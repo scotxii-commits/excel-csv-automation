@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "input": 6,
+    "duplicates_removed": 1,
+    "flagged": 3,
+    "output": 2
+  },
+  "flagged": [
+    {
+      "line": 5,
+      "problems": [
+        "invalid email: not-an-email"
+      ],
+      "row": {
+        "name": "Lina Noor",
+        "email": "not-an-email",
+        "date": "2026-01-07",
+        "amount": "300.00"
+      }
+    },
+    {
+      "line": 6,
+      "problems": [
+        "unparseable date: bad-date"
+      ],
+      "row": {
+        "name": "Karim Adel",
+        "email": "karim@example.com",
+        "date": "bad-date",
+        "amount": "450.00"
+      }
+    },
+    {
+      "line": 7,
+      "problems": [
+        "invalid amount: abc"
+      ],
+      "row": {
+        "name": "Mona Samir",
+        "email": "mona@example.com",
+        "date": "2026-01-08",
+        "amount": "abc"
+      }
+    }
+  ]
+}
